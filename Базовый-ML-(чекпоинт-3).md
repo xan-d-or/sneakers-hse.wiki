@@ -38,7 +38,16 @@
 
 CNN — оказался хуже, чем классический ML
 
-Предобученный ResNet, который мы дообучили на наших данных, показал качество в два раза лучше нашего ...
+Предобученный ResNet, который мы дообучили на наших данных, показал качество в два раза лучше нашего
+
+Код моделей можно посмотреть в папке [src/model/...](https://github.com/xan-d-or/sneakers-hse/tree/sift-baseline/src/model), обучение и eval в ноутбуке [notebooks/5-models/cnn.ipynb](https://github.com/xan-d-or/sneakers-hse/blob/sift-baseline/notebooks/5-models/cnn.ipynb)
+
+Итоговое качество обученной DL-модели:
+
+|           | precision | recall | f1 |
+|---|---|---|---|
+| macro avg | 0.71 | 0.64 | 0.65 |
+| weighted avg | 0.71 | 0.64 | 0.65 |
 
 
 ## Выводы
