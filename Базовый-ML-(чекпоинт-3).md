@@ -42,7 +42,7 @@ CNN — оказался хуже, чем классический ML
 
 Код моделей можно посмотреть в папке [src/model/...](https://github.com/xan-d-or/sneakers-hse/tree/sift-baseline/src/model), обучение и eval в ноутбуке [notebooks/5-models/cnn.ipynb](https://github.com/xan-d-or/sneakers-hse/blob/sift-baseline/notebooks/5-models/cnn.ipynb)
 
-Итоговое качество обученной DL-модели:
+Accuracy составило **64%**, доп. метрики качества обученной DL-модели:
 
 |           | precision | recall | f1 |
 |---|---|---|---|
